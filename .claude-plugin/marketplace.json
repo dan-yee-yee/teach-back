@@ -1,0 +1,16 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "teach-back",
+  "description": "Lessons that are tested on a learner model before they reach you.",
+  "owner": {
+    "name": "Daniel Sappington"
+  },
+  "plugins": [
+    {
+      "name": "teach-back",
+      "description": "Test a lesson on a weaker model until it passes, then teach it to you.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

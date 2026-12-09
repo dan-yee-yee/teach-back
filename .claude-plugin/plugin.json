@@ -1,0 +1,10 @@
+{
+  "name": "teach-back",
+  "version": "0.1.0",
+  "description": "Teach a concept by first testing the lesson on a weaker learner model until it truly gets it, then teaching you the version that worked.",
+  "author": {
+    "name": "Daniel Sappington"
+  },
+  "license": "MIT",
+  "keywords": ["learning", "teaching", "explanation", "subagent"]
+}
